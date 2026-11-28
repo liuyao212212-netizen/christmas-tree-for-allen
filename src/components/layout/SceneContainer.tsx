@@ -184,8 +184,8 @@ const SceneEnvironment: React.FC = () => {
 
     return (
         <>
-            {/* Environment & Stars */}
-            <Environment preset={SCENE_CONFIG.environment.preset} />
+            {/* Environment & Stars (本地 HDR，不走国外 CDN，微信里也能加载) */}
+            <Environment files="/textures/potsdamer_platz_1k.hdr" />
             <Stars
                 radius={SCENE_CONFIG.environment.stars.radius}
                 depth={SCENE_CONFIG.environment.stars.depth}

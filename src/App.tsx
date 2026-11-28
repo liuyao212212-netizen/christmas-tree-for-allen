@@ -5,6 +5,7 @@ import { LandingFlowController } from './components/ui/LandingFlowController.tsx
 import { ClickPrompt } from './components/ui/ClickPrompt.tsx';
 import { ActionHint } from './components/ui/ActionHint.tsx';
 import { LandingTitle } from './components/ui/LandingTitle.tsx';
+import { GreetingMessage } from './components/ui/GreetingMessage.tsx';
 import UsernameTransition from './components/ui/UsernameTransition.tsx';
 import { BackgroundMusicPlayer } from './components/ui/BackgroundMusicPlayer.tsx';
 import { AppConfig, PhotoData, UIState } from './types.ts';
@@ -298,6 +299,9 @@ function App() {
 
         {/* Landing Title - shown during entrance/text/morphing phases (2D canvas particles) */}
         <LandingTitle />
+
+        {/* Rose's greeting to Allen - shown from text phase through tree phase */}
+        <GreetingMessage />
 
         {/* Background Music Player - plays user-selected music from Controls */}
         <BackgroundMusicPlayer isMuted={isMuted} />

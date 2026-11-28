@@ -47,7 +47,8 @@ export interface FlowSlice {
 }
 
 export const createFlowSlice: StateCreator<AppState, [], [], FlowSlice> = (set) => ({
-    userName: null,
+    // 预设收礼人名字：打开链接直接看，不用输名字
+    userName: 'Allen',
     landingPhase: 'input',
     usernameTransitionComplete: false,
     treeMorphState: 'idle',
